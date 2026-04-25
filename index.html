@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rozee Maharjan | Fashion Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Rozee Maharjan, a Nepal-based fashion designer and Design Head at Gofi Brand."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <h1 class="brand">Rozee Maharjan</h1>
+        <a class="contact-link" href="#contact">Contact</a>
+      </nav>
+
+      <section class="hero-content container">
+        <p class="eyebrow">Fashion Designer • Nepal</p>
+        <h2>Designing bold denim stories for modern men and women.</h2>
+        <p>
+          I am a fashion designer based in Nepal with 2 years of experience and
+          currently working as <strong>Design Head at Gofi Brand</strong>, a
+          fast-fashion label focused on men's and women's denim wear.
+        </p>
+        <a class="cta" href="#showcase">View Portfolio</a>
+      </section>
+    </header>
+
+    <main>
+      <section id="about" class="section container">
+        <h3>About Me</h3>
+        <p>
+          My work blends trend-led fast-fashion direction with practical wearability.
+          At Gofi Brand, I lead concept direction, seasonal looks, denim silhouettes,
+          and styling for both menswear and womenswear collections.
+        </p>
+      </section>
+
+      <section id="showcase" class="section container">
+        <div class="section-header">
+          <h3>Portfolio Showcase</h3>
+          <p>Add your own project videos, images, titles, and descriptions here.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=80"
+              alt="Denim runway look"
+            />
+            <div class="card-body">
+              <h4>Urban Denim Capsule</h4>
+              <p>
+                A clean, minimal denim capsule for daily fast-fashion wear, built
+                around layering and neutral shades.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <video controls preload="metadata" poster="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8be?auto=format&fit=crop&w=1200&q=80">
+              <source src="https://cdn.coverr.co/videos/coverr-fashion-model-in-denim-3018/1080p.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div class="card-body">
+              <h4>Denim Motion Campaign</h4>
+              <p>
+                Behind-the-scenes styling direction showing movement, fit, and
+                comfort-focused denim construction.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+              alt="Women's denim styling"
+            />
+            <div class="card-body">
+              <h4>Women's Street Denim Edit</h4>
+              <p>
+                Contemporary women's fits with strong proportions and a youthful,
+                trend-conscious visual language.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container contact">
+        <h3>Contact Me</h3>
+        <p>
+          Want to collaborate, hire me, or discuss a project? Send me a mail directly.
+        </p>
+        <a class="mail-btn" href="mailto:rozee123maharjan@gmail.com?subject=Fashion%20Design%20Inquiry">
+          rozee123maharjan@gmail.com
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Rozee Maharjan • Gofi Brand</p>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
